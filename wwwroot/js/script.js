@@ -1,5 +1,10 @@
-﻿const API_URL = '/api/tasks';
+﻿/**
+ * Базовый URL API задач.
+ * Соответствует маршруту TasksController → /api/tasks
+ */
+const API_URL = '/api/tasks';
 
+/** Загружает список задач с сервера и рендерит их в DOM. */
 async function loadTasks()
 {
     const response = await fetch(API_URL);
@@ -32,6 +37,7 @@ async function loadTasks()
     });
 }
 
+/** Отправляет новую задачу на сервер и обновляет список. */
 async function addTask()
 {
     const input = document.getElementById('taskTitle');
@@ -49,6 +55,10 @@ async function addTask()
     loadTasks();
 }
 
+/**
+ * Экранирует HTML-спецсимволы для предотвращения XSS
+ * при вставке пользовательского ввода через innerHTML.
+ */
 function escapeHtml(str)
 {
     return str.replace(/[&<>]/g, function (m)
@@ -60,10 +70,12 @@ function escapeHtml(str)
     });
 }
 
+// Обработчики событи
 document.getElementById('addBtn').addEventListener('click', addTask);
 document.getElementById('taskTitle').addEventListener('keypress', (e) =>
 {
     if (e.key === 'Enter') addTask();
 });
 
+// Начальная загрузка задач при открытии страницы
 loadTasks();
