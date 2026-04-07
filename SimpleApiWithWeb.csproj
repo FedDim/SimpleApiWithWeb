@@ -15,6 +15,11 @@
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>style.cs</LastGenOutput>
     </Content>
+    <Content Update="wwwroot\js\script.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>script.js</DependentUpon>
+    </Content>
     <Content Update="wwwroot\js\script.js">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>script.cs</LastGenOutput>
