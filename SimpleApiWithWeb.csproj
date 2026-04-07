@@ -10,4 +10,19 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.7" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Update="wwwroot\css\style.css">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>style.cs</LastGenOutput>
+    </Content>
+    <Content Update="wwwroot\js\script.js">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>script.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Service Include="{508349b6-6b84-4df5-91f0-309beebad82d}" />
+  </ItemGroup>
+
 </Project>
